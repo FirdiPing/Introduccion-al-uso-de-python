@@ -16,3 +16,5 @@ def test_sumatorio_error_menor_que_cero():
 def test_sumatorio_error_tipo():
     with pytest.raises(TypeError):
         sumatorio("hola")
+        
+
